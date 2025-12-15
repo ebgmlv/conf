@@ -1,0 +1,8 @@
+{
+  "instructions": [
+    {"op": "load", "arg": 43},
+    {"op": "read"},
+    {"op": "write", "arg": 801},
+    {"op": "add", "arg": 573}
+  ]
+}
